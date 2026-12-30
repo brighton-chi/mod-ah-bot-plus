@@ -24,10 +24,13 @@
 #include "AuctionHouseSearcher.h"
 #include "Config.h"
 #include "Player.h"
+#include "WorldConfig.h"
 #include "WorldSession.h"
 #include "DatabaseEnv.h"
+#include "DBCStores.h"
 #include "ItemTemplate.h"
 #include "SharedDefines.h"
+#include "SpellInfo.h"
 #include "SpellMgr.h"
 #include <cmath>
 

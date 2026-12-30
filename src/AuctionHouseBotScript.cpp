@@ -3,6 +3,7 @@
 */
 
 #include "Chat.h"
+#include "Config.h"
 #include "ScriptMgr.h"
 #include "AuctionHouseBot.h"
 #include "Log.h"
